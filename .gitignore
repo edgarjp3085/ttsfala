@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.env
+piper/
+kokoro/
+voices/
+*.onnx
+*.bin
+*.wav
+*.mp3
+*.mp4
+*.jpg
+*.png
